@@ -32,7 +32,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=omprakash-0405&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=omprakash-0405&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=omprakash0405&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
 ---
@@ -40,7 +40,7 @@
 ## 📈 Activity Graph  
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=omprakash-0405&theme=react-dark&hide_border=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=omprakash0405&theme=react-dark&hide_border=true"/>
 </p>
 
 ---
